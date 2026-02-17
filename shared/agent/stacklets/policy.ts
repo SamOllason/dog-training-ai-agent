@@ -151,7 +151,7 @@ export class PolicyEnforcer {
  * REAL-WORLD EXAMPLES:
  * ─────────────────────────────────────────────────────────
  * 
- * Flank (Legal Automation):
+ * Legal Automation:
  * - Legal team updates contract review rules via admin UI
  * - "Flag any liability clause > $10M for manual review"
  * - No engineering team needed for policy changes

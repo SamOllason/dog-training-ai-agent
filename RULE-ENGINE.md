@@ -189,7 +189,7 @@ The rule engine supports these operators:
 
 ### How This Would Work in Production Systems
 
-#### Flank (Legal Contract Review)
+#### Legal Contract Review
 ```json
 {
   "name": "High-value indemnity escalation",
@@ -396,7 +396,7 @@ This demonstrates you understand:
    - Governance and approval workflows
 
 3. **Real-World Examples**
-   - Can discuss how Flank, Airbnb, Stripe do this
+   - Can discuss how Airbnb, Stripe do this
    - Understand the business value (speed, autonomy)
    - Recognize the engineering challenges
 

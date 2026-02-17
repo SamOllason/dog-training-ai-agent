@@ -8,7 +8,7 @@ import { dirname } from 'path';
  * 
  * THIS IS A PSEUDO-REALISTIC EXAMPLE OF HOW REAL SYSTEMS WORK:
  * 
- * In production systems (like Flank, Airbnb, Stripe, etc.):
+ * In production systems (like Airbnb, Stripe, etc.):
  * - Rules are stored in a DATABASE (PostgreSQL, MongoDB), not JSON files
  * - SMEs (legal, compliance, ops teams) edit rules via a WEB UI
  * - Rules go through APPROVAL WORKFLOWS before going live

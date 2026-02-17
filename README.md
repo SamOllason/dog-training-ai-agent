@@ -144,7 +144,7 @@ See **[AGENT-ARCHITECTURE.md](./AGENT-ARCHITECTURE.md)** for a complete technica
 See **[RULE-ENGINE.md](./RULE-ENGINE.md)** for details on the data-driven policy system:
 - How rules are stored and managed by non-developers
 - When to use hardcoded vs data-driven approaches
-- Real-world examples (Flank, Airbnb, Stripe)
+- Real-world examples (Airbnb, Stripe)
 - How SMEs update business logic via UI
 
 ---
@@ -417,7 +417,7 @@ This project demonstrates **core agent concepts** you need to understand:
 
 ## 🚀 What Production Agents Need (Beyond This Repo)
 
-This repo demonstrates **concepts**. Production agents at companies like Flank need:
+This repo demonstrates **concepts**. Production agents at companies need:
 
 ### 1. **Error Handling & Resilience**
 ```typescript
