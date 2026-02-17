@@ -1,0 +1,145 @@
+{
+  "$schema": "Training Safety Rules Configuration",
+  "version": "1.0.0",
+  "lastUpdated": "2026-02-12T10:30:00Z",
+  "description": "Safety rules for dog training sessions. In production, this would live in a database and be managed via a web UI by the training/legal team.",
+  
+  "rules": [
+    {
+      "id": "rule-001",
+      "name": "No off-lead recall in unfenced areas",
+      "description": "Dogs must be in fenced areas for recall training to prevent them running into danger",
+      "severity": "violation",
+      "enabled": true,
+      "owner": "sarah.trainer@company.com",
+      "conditions": [
+        {
+          "field": "trainingType",
+          "operator": "equals",
+          "value": "recall"
+        },
+        {
+          "field": "environment.fenced",
+          "operator": "equals",
+          "value": false
+        }
+      ],
+      "message": "Off-lead recall training requires a fenced area for safety",
+      "metadata": {
+        "category": "safety",
+        "created": "2026-01-15",
+        "lastModified": "2026-02-10",
+        "approvedBy": "jane.manager@company.com"
+      }
+    },
+    {
+      "id": "rule-002",
+      "name": "Tired dog session duration limit",
+      "description": "Limit session length when dog's energy is low to prevent frustration and negative associations",
+      "severity": "warning",
+      "enabled": true,
+      "owner": "sarah.trainer@company.com",
+      "conditions": [
+        {
+          "field": "energy",
+          "operator": "equals",
+          "value": "tired"
+        },
+        {
+          "field": "durationMinutes",
+          "operator": "greaterThan",
+          "value": 15
+        }
+      ],
+      "message": "Training sessions longer than 15 minutes are not recommended for tired dogs",
+      "metadata": {
+        "category": "wellbeing",
+        "created": "2026-01-20",
+        "lastModified": "2026-02-05",
+        "approvedBy": "jane.manager@company.com"
+      }
+    },
+    {
+      "id": "rule-003",
+      "name": "Unsafe footing restriction",
+      "description": "Prevent injury by avoiding training on unsafe surfaces (ice, mud, sharp objects)",
+      "severity": "violation",
+      "enabled": true,
+      "owner": "sarah.trainer@company.com",
+      "conditions": [
+        {
+          "field": "environment.footingSafe",
+          "operator": "equals",
+          "value": false
+        }
+      ],
+      "message": "Cannot train on unsafe surfaces - risk of injury to dog",
+      "metadata": {
+        "category": "safety",
+        "created": "2026-01-15",
+        "lastModified": "2026-01-15",
+        "approvedBy": "jane.manager@company.com"
+      }
+    },
+    {
+      "id": "rule-004",
+      "name": "High distraction environment warning",
+      "description": "Warn trainers about high-distraction environments which may reduce training effectiveness",
+      "severity": "warning",
+      "enabled": true,
+      "owner": "sarah.trainer@company.com",
+      "conditions": [
+        {
+          "field": "environment.distractionLevel",
+          "operator": "equals",
+          "value": "high"
+        }
+      ],
+      "message": "High distraction environment - consider starting in a calmer location",
+      "metadata": {
+        "category": "effectiveness",
+        "created": "2026-01-25",
+        "lastModified": "2026-01-25",
+        "approvedBy": "jane.manager@company.com"
+      }
+    },
+    {
+      "id": "rule-005",
+      "name": "Low energy high intensity warning",
+      "description": "Warn when planning intensive training with a low-energy dog",
+      "severity": "warning",
+      "enabled": true,
+      "owner": "sarah.trainer@company.com",
+      "conditions": [
+        {
+          "field": "energy",
+          "operator": "equals",
+          "value": "low"
+        },
+        {
+          "field": "durationMinutes",
+          "operator": "greaterThan",
+          "value": 10
+        }
+      ],
+      "message": "Dog has low energy - consider a shorter session or energy-building activities first",
+      "metadata": {
+        "category": "wellbeing",
+        "created": "2026-02-01",
+        "lastModified": "2026-02-01",
+        "approvedBy": "jane.manager@company.com"
+      }
+    }
+  ],
+  
+  "_comments": {
+    "note": "In a real enterprise system:",
+    "storage": "These rules would be in a PostgreSQL/MongoDB database, not a JSON file",
+    "editing": "Training SMEs would edit via a web UI with form builders and visual rule composers",
+    "workflow": "Changes would go through approval workflow before going live",
+    "versioning": "Full audit trail of who changed what and when",
+    "testing": "Rules could be tested against historical data before deployment",
+    "rollback": "Instant rollback to previous versions if issues arise",
+    "targeting": "Rules could be targeted to specific teams, regions, or A/B test groups"
+  }
+}
