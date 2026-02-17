@@ -374,13 +374,13 @@ Would test with **real OpenAI API** in staging/CI:
 
 ---
 
-## ✨ Why This Is a Great Interview/Learning Demo
+## ✨ Why This Example Is Valuable
 
-- It shows you understand **agentic architecture**, not just LLMs.
-- It mirrors enterprise features: autonomy, escalation, safety, auditability.
-- It's fun, memorable, and clearly themed without being odd.
-- It demonstrates **end-to-end workflow automation** — the core value of production agent systems.
-- **It actually runs!** No mocked responses - real code demonstrating real patterns.
+- Demonstrates **agentic architecture**, not just LLM integration
+- Mirrors enterprise patterns: autonomy, escalation, safety, auditability
+- Clear, practical example of AI agent design principles
+- Shows **end-to-end workflow automation** — the core value of production agent systems
+- **Actually runs** - real code demonstrating real patterns
 
 ---
 
@@ -406,12 +406,12 @@ This project demonstrates **core agent concepts** you need to understand:
 - ✅ **Type safety** - TypeScript for reliability
 - ✅ **Separation of concerns** - Tools, orchestration, policies separate
 
-### What You Can Say in Interviews
-- "I understand how LLMs integrate with tool calling"
-- "I've built an agent with proper escalation patterns"
-- "I know the difference between the LLM (brain) and the full agent system"
-- "I've implemented data-driven policy engines similar to Stripe/Airbnb"
-- "I understand audit logging and observability requirements"
+### Key Concepts Demonstrated
+- LLM integration with tool/function calling patterns
+- Agent architecture with escalation and human-in-the-loop
+- Distinction between LLM reasoning (brain) and full agent system
+- Data-driven policy engines (similar to Stripe/Airbnb patterns)
+- Audit logging and observability for autonomous systems
 
 ---
 

@@ -169,12 +169,12 @@ See how the agent behavior changes based on your rules!
 
 ---
 
-## 💡 Interview Discussion Points
+## 💡 Discussion Points
 
-Use these scenarios to discuss:
+These scenarios illustrate key questions:
 
-1. **Guardrails**: What policies would you add for legal workflows?
-2. **Escalation**: When should enterprise agents escalate vs. proceed?
+1. **Guardrails**: What policies would you add for different workflows?
+2. **Escalation**: When should agents escalate vs. proceed autonomously?
 3. **Observability**: How would you make audit logs searchable/analyzable?
-4. **Tools**: What external systems would agents need to check?
-5. **Reasoning**: Where would you integrate LLMs in this architecture?
+4. **Tools**: What external systems would agents need to integrate with?
+5. **Reasoning**: Where would you use LLM reasoning vs deterministic logic?

@@ -381,9 +381,9 @@ Watch the console output for:
 
 ---
 
-## 🎯 Interview Talking Points
+## 🎯 Key Takeaways
 
-This demonstrates you understand:
+This implementation demonstrates:
 
 1. **Enterprise Architecture Patterns**
    - Both hardcoded and data-driven approaches
@@ -396,11 +396,11 @@ This demonstrates you understand:
    - Governance and approval workflows
 
 3. **Real-World Examples**
-   - Can discuss how Airbnb, Stripe do this
-   - Understand the business value (speed, autonomy)
-   - Recognize the engineering challenges
+   - How companies like Airbnb and Stripe manage business rules
+   - Business value of this approach (speed, autonomy)
+   - Engineering challenges and solutions
 
-4. **System Design Skills**
+4. **System Design Principles**
    - Separation of concerns (tools vs policies)
    - Extensibility and maintainability
    - Performance vs flexibility trade-offs

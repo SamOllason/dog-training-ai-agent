@@ -111,13 +111,13 @@ src/
 
 ---
 
-## 💡 For Your Interview
+## 💡 Understanding the Core Concepts
 
-Be ready to explain:
+Key points to understand:
 
-1. **Why this isn't just an LLM call**
+1. **This is more than just an LLM call**
    - It's a system of tools, policies, and supervision
-   - The LLM would be just one component (in `plan.ts`)
+   - The LLM is just one component (the reasoning engine)
 
 2. **How this maps to enterprise use cases**
    - Replace "training plan" → "contract draft"
